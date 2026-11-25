@@ -96,7 +96,7 @@ implicit_bathy requires that contributors sign out a [Contributor License
 Agreement](https://en.wikipedia.org/wiki/Contributor_License_Agreement). The
 purpose of this CLA is to ensure that the project has the necessary ownership or
 grants of rights over all contributions to allow them to distribute under the
-chosen license (Affero General Public License 3.0).
+chosen license (Apache License 2.0).
 
 To accept your contribution, we need you to complete, sign and email to cnes  fr* an [Individual Contributor Licensing
 Agreement](https://implicit_bathy/.../assets/icla-en.odt) (ICLA) form and a
