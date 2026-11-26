@@ -4,7 +4,8 @@
 
 The project aims to estimate lake variables (volume change,water surface elevation, area, bathymetry) from SWOT point cloud data (PIXC)
 
-![combinaison_predicted_z](https://gitlab.cnes.fr/campus/stages/2024-tpa-nicolas/-/raw/develop/example_config/combinaison_predicted_z_COP30.png)
+![combinaison_predicted_z](https://github.com/CNES/implicit-bathymetry/tree/main/example_config/combinaison_predicted_z_COP30.png)
+
 
 # Step 1 : Dataset creation
 
